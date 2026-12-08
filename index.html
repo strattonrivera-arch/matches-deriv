@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#090909" />
+  <meta name="description" content="matches.pro — market predictions and analysis in one place." />
+  <title>matches.pro — Market Intelligence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#home" aria-label="matches.pro home"><span class="brand-mark">m.</span><span>matches<span class="gold">.pro</span></span></a>
+      <div class="side-label">WORKSPACE</div>
+      <nav class="nav-list" aria-label="Main navigation">
+        <button class="nav-item active" data-page="dashboard"><span>◫</span> Dashboard</button>
+        <button class="nav-item" data-page="matches"><span>⌁</span> Matches signals <small>3 / 20</small></button>
+        <button class="nav-item" data-page="overunder"><span>↕</span> Over / Under <small>PRO</small></button>
+        <button class="nav-item" data-page="history"><span>◷</span> Signal history</button>
+      </nav>
+      <div class="side-label account-label">ACCOUNT</div>
+      <nav class="nav-list">
+        <button class="nav-item" data-page="membership"><span>◇</span> Membership</button>
+        <button class="nav-item" data-page="settings"><span>⚙</span> Settings</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="help-card"><div class="help-icon">✦</div><strong>Trade with clarity.</strong><p>Understand the setup before making a decision.</p></div>
+        <div class="user-mini"><div class="avatar">G</div><div><strong>Guest account</strong><span>Free preview</span></div><span class="dots">•••</span></div>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="mobile-menu" id="menuToggle" aria-label="Toggle navigation">☰</button>
+        <div class="breadcrumb">Workspace <span>/</span> <strong id="crumb">Dashboard</strong></div>
+        <div class="top-actions"><span class="market-status"><i></i> DEMO PREVIEW</span><button class="upgrade-small" data-go="membership">Explore Pro <span>↗</span></button></div>
+      </header>
+
+      <section class="page active-page" id="page-dashboard">
+        <div class="welcome-row"><div><div class="eyebrow">MONDAY, YOUR MARKET OVERVIEW</div><h1>Good to have you here<span class="gold">.</span></h1><p class="subhead">Your market intelligence, all in one place.</p></div><div class="date-chip">◷ &nbsp; <span id="today"></span></div></div>
+        <div class="notice"><span class="notice-icon">i</span><div><strong>Preview mode</strong><p>This is a website prototype. No live prices or trading predictions are being generated yet.</p></div><button class="notice-close" aria-label="Dismiss notice">×</button></div>
+        <div class="stats-grid">
+          <article class="stat-card"><div class="stat-top"><span>Matches signals today</span><span class="stat-icon">⌁</span></div><div class="stat-value">0 <small>/ 3</small></div><div class="stat-foot">Free daily allowance</div><div class="progress"><span style="width:0%"></span></div></article>
+          <article class="stat-card"><div class="stat-top"><span>Over / Under signals</span><span class="stat-icon">↕</span></div><div class="stat-value">—</div><div class="stat-foot">Pro membership feature</div><div class="locked-line">◇ Unlock with Pro</div></article>
+          <article class="stat-card"><div class="stat-top"><span>Verified win rate</span><span class="stat-icon">◎</span></div><div class="stat-value">— <small>%</small></div><div class="stat-foot">Published after validation</div><div class="stat-foot muted">No unverified performance claims</div></article>
+        </div>
+        <div class="section-heading"><div><div class="eyebrow">YOUR SIGNAL FEED</div><h2>Latest opportunities</h2></div><button class="text-link" data-go="matches">View all signals <span>→</span></button></div>
+        <div class="empty-state"><div class="empty-symbol">⌁</div><h3>No verified signals yet</h3><p>When the prediction engine is connected and tested, eligible signals will appear here.</p><span class="pill neutral">ENGINE NOT CONNECTED</span></div>
+        <div class="bottom-grid"><article class="panel"><div class="panel-heading"><div><div class="eyebrow">MARKET COVERAGE</div><h3>Deriv markets</h3></div><span class="pill neutral">ROADMAP</span></div><div class="market-list"><div><span class="market-dot"></span> Volatility Indices <span class="market-tag">Planned</span></div><div><span class="market-dot"></span> Boom & Crash <span class="market-tag">Planned</span></div><div><span class="market-dot"></span> Step Index <span class="market-tag">Planned</span></div><div><span class="market-dot"></span> Forex <span class="market-tag">Planned</span></div></div></article><article class="panel pro-panel"><div class="pro-crown">✦</div><div class="eyebrow gold">MATCHES.PRO PRO</div><h3>More insight.<br>One simple price.</h3><p>Get up to 20 curated Matches signals daily, plus access to qualifying Over / Under signals.</p><div class="pro-price">$20<span> / month</span></div><button class="gold-button" data-go="membership">Explore membership <span>→</span></button></article></div>
+        <footer>© 2026 matches.pro <span>Independent market analysis. Trading involves risk.</span></footer>
+      </section>
+
+      <section class="page" id="page-matches"><div class="eyebrow">PREDICTION FEED</div><h1>Matches signals<span class="gold">.</span></h1><p class="subhead">Carefully selected Matches contract opportunities.</p><div class="limit-banner"><div><strong>Daily signal allowance</strong><p>Free preview: up to 3 signals per day · Pro: up to 20 signals per day</p></div><span class="pill gold-pill">0 / 3 USED</span></div><div class="empty-state"><div class="empty-symbol">⌁</div><h3>Your signal feed is waiting</h3><p>Signals will appear here only after the engine has been tested and connected to supported Deriv contracts.</p><span class="pill neutral">NO LIVE SIGNALS</span></div></section>
+
+      <section class="page" id="page-overunder"><div class="eyebrow">PRO SIGNAL FEED</div><h1>Over / Under<span class="gold">.</span></h1><p class="subhead">Digit Over and Digit Under analysis for supported markets.</p><div class="pro-lock"><div class="lock-icon">◇</div><div><h3>Included with Pro</h3><p>Pro members can access qualifying Over / Under signals generated by the engine. “Unlimited” means all valid opportunities, not a guaranteed number of signals.</p><button class="gold-button" data-go="membership">View Pro membership →</button></div></div><div class="empty-state compact"><h3>No signals available</h3><p>There are no validated signals to display in this prototype.</p></div></section>
+
+      <section class="page" id="page-history"><div class="eyebrow">TRANSPARENCY</div><h1>Signal history<span class="gold">.</span></h1><p class="subhead">Every published signal should remain recorded, including losses.</p><div class="table-wrap"><table><thead><tr><th>TIME</th><th>MARKET</th><th>CONTRACT</th><th>PREDICTION</th><th>RESULT</th></tr></thead><tbody><tr><td colspan="5" class="table-empty">No recorded signals yet. Historical performance will appear here after testing.</td></tr></tbody></table></div></section>
+
+      <section class="page" id="page-membership"><div class="eyebrow">SIMPLE, TRANSPARENT PRICING</div><h1>Choose your access<span class="gold">.</span></h1><p class="subhead">Start free. Upgrade when you want more market analysis.</p><div class="pricing-grid"><article class="price-card"><div class="eyebrow">STARTER</div><h2>Free</h2><p class="price-desc">Explore the platform at no cost.</p><ul><li>3 Matches signals per day</li><li>Basic signal history</li><li>Dashboard access</li><li class="disabled">Pro Over / Under feed</li><li class="disabled">Full performance analytics</li></ul><button class="outline-button" disabled>Current preview plan</button></article><article class="price-card featured"><div class="popular">PRO MEMBERSHIP</div><div class="eyebrow gold">MORE MARKET INSIGHT</div><h2>$20<span> / month</span></h2><p class="price-desc">Affordable access to the full signal experience.</p><ul><li>Up to 20 Matches signals daily</li><li>All qualifying Over / Under signals</li><li>Full signal history</li><li>Detailed performance analytics</li><li>In-website signal updates</li></ul><button class="gold-button" id="notifyPro">Join the launch list <span>→</span></button><div class="fine-print">Payments are not enabled in this prototype.</div></article></div><p class="pricing-note">Proposed pricing. Final features and availability may change after testing. Subscription does not guarantee profitable trades.</p></section>
+
+      <section class="page" id="page-settings"><div class="eyebrow">PREFERENCES</div><h1>Settings<span class="gold">.</span></h1><p class="subhead">Account controls will be available when registration is implemented.</p><div class="panel settings-panel"><div><strong>Account status</strong><span>Guest preview</span></div><div><strong>Signal delivery</strong><span>Inside the matches.pro website</span></div><div><strong>Market data</strong><span>Not connected yet</span></div><div><strong>Authentication</strong><span>Coming in the next development milestone</span></div></div></section>
+      <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
